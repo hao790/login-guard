@@ -118,7 +118,7 @@ public final class LoginService {
     private LoginResult recordFailure(UserAccount account, Instant now) {
         int attempts = account.getFailedAttempts() + 1;
         account.setFailedAttempts(attempts);
-        if (attempts > MAX_FAILED_ATTEMPTS) {
+        if (attempts >= MAX_FAILED_ATTEMPTS) {
             account.setLockedUntil(now.plus(LOCK_DURATION));
             return lockedResult(account, now);
         }
