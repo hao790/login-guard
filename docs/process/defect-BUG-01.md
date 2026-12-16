@@ -9,7 +9,7 @@
 | 严重级别 | 高（核心安全验收不通过） |
 | 发现环境 | 本地 JUnit 5 + JDK 21，`mvn test` |
 | 状态流转 | 新建（12-11）→ 修复中（12-11）→ 待验证（12-11）→ 已关闭（12-12） |
-| 关联修复提交 | `fix(auth): lock account on fifth failure (BUG-01)` |
+| 关联修复提交 | `b682821 fix(auth): lock account on fifth failure (BUG-01)` |
 | 回归结果 | 全量 56/56 通过；TC-09/10 通过 |
 
 ## 重现步骤

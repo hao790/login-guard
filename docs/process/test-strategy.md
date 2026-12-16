@@ -78,7 +78,7 @@ void tc20_passwordsStoredAsSaltedPbkdf2Hashes() { /* ... */ }
 
 ## 6. 缺陷追溯
 
-BUG-01（高，TC-10）：“应锁定 / 实际第 6 次才锁”——缺陷版本上全量 56 项中 3 项失败（TC-10、TC-11、TC-12）。状态：新建→修复中→待验证→已关闭；修复提交 `0c943f0 fix(auth): lock account on fifth failure (BUG-01)`，回归 TC-09～TC-12 与全量 56 项通过。详情见 `defect-BUG-01.md`。
+BUG-01（高，TC-10）：“应锁定 / 实际第 6 次才锁”——缺陷版本上全量 56 项中 3 项失败（TC-10、TC-11、TC-12）。状态：新建→修复中→待验证→已关闭；修复提交 `b682821 fix(auth): lock account on fifth failure (BUG-01)`，回归 TC-09～TC-12 与全量 56 项通过。详情见 `defect-BUG-01.md`。
 
 ## 7. 需求—用例—代码追溯矩阵
 
